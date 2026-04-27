@@ -1,0 +1,12 @@
+# Laravel
+BE/vendor/
+BE/node_modules/
+BE/.env
+
+# Vue
+FE/node_modules/
+FE/dist/
+
+# system
+.DS_Store
+Thumbs.db
