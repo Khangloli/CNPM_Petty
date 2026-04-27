@@ -1,12 +1,45 @@
-# Laravel
-BE/vendor/
-BE/node_modules/
+# Backend / Laravel
+BE/*.log
+BE/.DS_Store
 BE/.env
+BE/.env.backup
+BE/.env.production
+BE/.fleet
+BE/.idea
+BE/.nova
+BE/.phpactor.json
+BE/.phpunit.cache
+BE/.phpunit.result.cache
+BE/.vscode
+BE/.zed
+BE/auth.json
+BE/Homestead.json
+BE/Homestead.yaml
+BE/node_modules/
+BE/public/build
+BE/public/hot
+BE/public/storage
+BE/storage/*.key
+BE/storage/pail
+BE/vendor/
+BE/Thumbs.db
 
-# Vue
-FE/node_modules/
+# Frontend / Vue
+FE/*.log
+FE/*.local
+FE/.DS_Store
 FE/dist/
+FE/dist-ssr/
+FE/lerna-debug.log*
+FE/logs/
+FE/node_modules/
+FE/npm-debug.log*
+FE/pnpm-debug.log*
+FE/yarn-debug.log*
+FE/yarn-error.log*
 
-# system
+# System / editor
 .DS_Store
 Thumbs.db
+.idea
+.vscode
